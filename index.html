@@ -1,0 +1,76 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RAGA-16</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="unlock-screen">
+    <div id="unlock-box">
+      <p class="unlock-title">RAGA-16</p>
+      <p class="unlock-sub">Indian Rhythm Machine</p>
+      <button id="unlock-btn">Tap to Start</button>
+    </div>
+  </div>
+
+  <div class="dp" id="app" style="display:none;">
+
+    <div class="dp-header">
+      <span class="dp-title">RAGA-16</span>
+      <span class="dp-model">8-Voice / Indian Percussion Edition</span>
+    </div>
+
+    <div class="controls">
+
+      <div class="ctrl-group">
+        <span class="ctrl-label">BPM</span>
+
+        <input
+          type="range"
+          id="bpm"
+          min="60"
+          max="180"
+          value="100"
+          step="1"
+        />
+
+        <span class="ctrl-val" id="bpm-out">100</span>
+      </div>
+
+      <div class="ctrl-group vol">
+        <span class="ctrl-label">Vol</span>
+
+        <input
+          type="range"
+          id="vol"
+          min="0"
+          max="1"
+          value="0.7"
+          step="0.05"
+        />
+      </div>
+
+      <button class="btn" id="play-btn">Play</button>
+      <button class="btn" id="clear-btn">Clear</button>
+
+    </div>
+
+    <div class="pad-grid" id="pad-grid"></div>
+
+    <div class="sequencer" id="sequencer"></div>
+
+    <p class="hint">
+      Q W E R · A S D F — Indian Percussion Sequencer
+    </p>
+
+  </div>
+
+  <script src="drumpad.js"></script>
+
+</body>
+</html>
